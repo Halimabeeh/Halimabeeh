@@ -1,5 +1,5 @@
 - Hello! I am Halima! Glad you stumbled upon my profile
-- I’m interested in Backend and cybersecurity
+- I’m interested in AI and Data Science
 - I'm currently good at working in python(django), mysql and java
 - I’m currently learning javascript and php
 - I’m looking to collaborate on simple web development and desktop applications
